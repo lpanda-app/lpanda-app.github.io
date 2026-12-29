@@ -1,1 +1,15 @@
-IyBMUGFuZGEKCioqWW91ciByYW5nZSwgeW91ciBjYWxsKioKCkxQYW5kYSBpcyBhIHBob25lIGFwcCBmb3IgTWV0ZW9yYSBETE1NIG9uIFNvbGFuYS4gRmluZCBhIHBvb2wsIG9wZW4gYSBwb3NpdGlvbiB3aXRoIGEgdGFwLCBzZXQgeW91ciBleGl0LCBhbmQgZm9sbG93IGl0IGxpdmUuIEl0IHJ1bnMgb24geW91ciBvd24gc2VydmVyLCBhbmQgeW91ciBrZXlzIHN0YXkgdGhlcmUuCgpXZWJzaXRlIGFuZCBpbnN0YWxsIGd1aWRlOiBodHRwczovL2xwYW5kYS1hcHAuZ2l0aHViLmlvCgojIyBGaWxlcwoKLSBgTFBhbmRhLnNoYDogaW5zdGFsbHMgYW5kIHVwZGF0ZXMgTFBhbmRhIG9uIHlvdXIgc2VydmVyIChVYnVudHUgb3IgRGViaWFuKQotIGBMUGFuZGEuYXBrYDogQW5kcm9pZCBhcHAsIG9wdGlvbmFsCi0gYGluZGV4Lmh0bWxgOiB0aGUgd2Vic2l0ZQoKUHJvdmlkaW5nIGxpcXVpZGl0eSBpbnZvbHZlcyByaXNrLiBOb3QgYWZmaWxpYXRlZCB3aXRoIE1ldGVvcmEuCg==
+# LPanda
+
+**Your range, your call**
+
+LPanda is a phone app for Meteora DLMM on Solana. Find a pool, open a position with a tap, set your exit, and follow it live. It runs on your own server, and your keys stay there.
+
+Website and install guide: https://lpanda-app.github.io
+
+## Files
+
+- `LPanda.sh`: installs and updates LPanda on your server (Ubuntu or Debian)
+- `LPanda.apk`: Android app, optional
+- `index.html`: the website
+
+Providing liquidity involves risk. Not affiliated with Meteora.
